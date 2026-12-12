@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Start here",
+    "file": "start.md",
+    "part": "Orientation"
+  },
+  {
+    "title": "1. Building a network from services",
+    "file": "chapters/01-layered-network-services.md",
+    "part": "Architecture and links"
+  },
+  {
+    "title": "2. Turning a noisy channel into a framed link",
+    "file": "chapters/02-framed-and-reliable-links.md",
+    "part": "Architecture and links"
+  },
+  {
+    "title": "3. Modeling network delay",
+    "file": "chapters/03-delay-and-queueing.md",
+    "part": "Performance and sharing"
+  },
+  {
+    "title": "4. Sharing one channel among many senders",
+    "file": "chapters/04-sharing-a-medium.md",
+    "part": "Performance and sharing"
+  },
+  {
+    "title": "5. Choosing routes and designing the network",
+    "file": "chapters/05-routing-and-network-design.md",
+    "part": "Routing and control"
+  },
+  {
+    "title": "6. Controlling data in flight and admitting load",
+    "file": "chapters/06-controlling-flight-and-admission.md",
+    "part": "Routing and control"
+  }
+]

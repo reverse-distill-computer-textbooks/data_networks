@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 242" role="img" aria-labelledby="title desc">
+<title id="title">Two capacities and three flows</title>
+<desc id="desc">Link 1 has two units from A and two from B. Link 2 has two units from B and four from C.</desc>
+<rect width="720" height="242" rx="15" fill="#eef6ff"/>
+<g font-family="system-ui,sans-serif" fill="#143a5c">
+<text x="26" y="36" font-size="19" font-weight="700">Final link usage after progressive filling</text>
+<text x="26" y="94" font-size="17">Link 1 · capacity 4</text>
+<text x="26" y="164" font-size="17">Link 2 · capacity 6</text>
+<rect x="208" y="66" width="140" height="45" rx="5" fill="#a1c7f7"/>
+<rect x="348" y="66" width="140" height="45" rx="5" fill="#6fdbc6"/>
+<rect x="208" y="136" width="140" height="45" rx="5" fill="#6fdbc6"/>
+<rect x="348" y="136" width="280" height="45" rx="5" fill="#f2cf76"/>
+<g text-anchor="middle" font-size="16" font-weight="700">
+<text x="278" y="94">A · 2</text><text x="418" y="94">B · 2</text>
+<text x="278" y="164">B · 2</text><text x="488" y="164">C · 4</text>
+</g>
+<text x="26" y="218" font-size="14">Flow B consumes two units on both links.</text>
+</g></svg>
